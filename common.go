@@ -56,3 +56,8 @@ func Between(s, left, right string) string {
 	rightAbsIdx := contentStart + rightIdx
 	return s[contentStart:rightAbsIdx]
 }
+
+// ByteSize returns the number of bytes in s, not the number of runes.
+func ByteSize(s string) int {
+	return len(s)
+}
